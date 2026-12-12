@@ -23,6 +23,7 @@ kalau ditonton berurutan, kampungnya terlihat tumbuh.
   <EpisodeKartu :no="16" judul="Semua Kebagian" gambar="/episode/rapat-pertama-sampul.jpg" tayang="30 Okt 2026" durasi="44 dtk" href="https://www.instagram.com/reel/DfG_4gJDI0J/" />
   <EpisodeKartu :no="17" judul="Sendiri-sendiri" gambar="/episode/warga-keempat-sampul.jpg" tayang="2 Nov 2026" durasi="40 dtk" href="https://www.instagram.com/reel/DfOp2MLAFLR/" />
   <EpisodeKartu :no="18" judul="Lolos Seleksi" gambar="/episode/marbot-pertama-sampul.jpg" tayang="5 Nov 2026" durasi="66 dtk" href="https://www.instagram.com/reel/DfWOwDGGYrQ/" />
+  <EpisodeKartu :no="20" judul="Mikir Dulu" gambar="/episode/order-tukang-ketik-sampul.jpg" tayang="12 Des 2026" durasi="53 dtk" href="https://www.instagram.com/reel/Dg1RB4MBqd-/" />
 </div>
 
 ## Episode 1 · Warga Pertama
@@ -282,3 +283,17 @@ Siang di balai, lowongan marbot sudah dipasang dari pagi, dan pelamarnya baru sa
 > "Saingannya ayam, Des."
 
 **Pertama kali:** Warga keempat, Mang Enjen, diterima jadi marbot musholla, dan ajakan vote pertama untuk penonton.
+
+## Episode 20 · Mikir Dulu
+
+![Pak Lurah berdiri di depan meja Tukang Ketik di pos 1 sambil membuka ajakan order untuk penonton](/episode/order-tukang-ketik-adegan.jpg){.adegan}
+
+**Tayang:** 12 Desember 2026 · ±53 detik · [Tonton di Instagram](https://www.instagram.com/reel/Dg1RB4MBqd-/)
+
+Siang di balai, Pak Lurah menanyakan komen buat Tukang Ketik, dan Pak Sekdes bilang masih sepi, orangnya nganggur dari pagi. Jadi hari ini Pak Lurah yang kasih kerjaan, diantar sendiri dengan jalan kaki ke pos 1. Sampai di meja, ia minta pengumuman diketik, lalu berhenti sebentar untuk mikir isinya. Tukang Ketik, yang cepat dan patuh, sudah langsung menjadikannya file. Di ujung cerita, Pak Lurah membuka ajakan order untuk penonton lewat komen.
+
+> "Lho. Itu aku lagi mikir, Kang."
+
+> "Yang barusan jangan diketik."
+
+**Pertama kali:** Order pertama yang benar-benar dikerjakan di layar, dan Tukang Ketik pun menerima kerjaan dari Pak Lurah.
