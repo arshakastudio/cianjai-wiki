@@ -24,6 +24,7 @@ kalau ditonton berurutan, kampungnya terlihat tumbuh.
   <EpisodeKartu :no="17" judul="Sendiri-sendiri" gambar="/episode/warga-keempat-sampul.jpg" tayang="2 Nov 2026" durasi="40 dtk" href="https://www.instagram.com/reel/DfOp2MLAFLR/" />
   <EpisodeKartu :no="18" judul="Lolos Seleksi" gambar="/episode/marbot-pertama-sampul.jpg" tayang="5 Nov 2026" durasi="66 dtk" href="https://www.instagram.com/reel/DfWOwDGGYrQ/" />
   <EpisodeKartu :no="20" judul="Mikir Dulu" gambar="/episode/order-tukang-ketik-sampul.jpg" tayang="12 Des 2026" durasi="53 dtk" href="https://www.instagram.com/reel/Dg1RB4MBqd-/" />
+  <EpisodeKartu :no="21" judul="Dari Awal" gambar="/episode/order-kedua-sampul.jpg" tayang="15 Des 2026" durasi="51 dtk" href="https://www.instagram.com/reel/Dg8uDFhhffH/" />
 </div>
 
 ## Episode 1 · Warga Pertama
@@ -297,3 +298,17 @@ Siang di balai, Pak Lurah menanyakan komen buat Tukang Ketik, dan Pak Sekdes bil
 > "Yang barusan jangan diketik."
 
 **Pertama kali:** Order pertama yang benar-benar dikerjakan di layar, dan Tukang Ketik pun menerima kerjaan dari Pak Lurah.
+
+## Episode 21 · Dari Awal
+
+![Pak Lurah berdiri di pematang sawah, Pak Sekdes mencangkul di belakangnya, sambil membuka ajakan order untuk penonton](/episode/order-kedua-adegan.jpg){.adegan}
+
+**Tayang:** 15 Desember 2026 · ±51 detik · [Tonton di Instagram](https://www.instagram.com/reel/Dg8uDFhhffH/)
+
+Siang di balai, komen masih sepi, jadi Pak Lurah kembali memberi order sendiri kepada Pak Sekdes: cariin bahan makan siang. Pak Sekdes menjawab siap dan bilang ia akan mencarinya dari awal. Sejam kemudian, perut Pak Lurah mulai berbunyi dan makan siang belum juga datang, jadi ia menyusul jalan kaki ke sawah. Di sana Pak Sekdes, berseragam, sedang mencangkul dengan serius. Di ujung cerita, Pak Lurah membuka lagi ajakan order lewat komen.
+
+> "Des, cariin bahan makan siang. Lapar pisan."
+
+> "...Ya udah. Makan siangku nyusul."
+
+**Pertama kali:** Order pertama untuk Pak Sekdes, dan order pertama yang bukan ngetik.
